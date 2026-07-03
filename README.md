@@ -1,6 +1,6 @@
 # File System Emulator
 
-File system emulator with some standard UNIX user-level commands (pwd | ls | mkdir | cd | touch).
+File system emulator with some standard UNIX user-level commands (pwd, ls, mkdir, cd, touch).
 
 ## Run
 
